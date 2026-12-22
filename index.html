@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joel Peter Joseph — Ocean Data Scientist &amp; AI/ML Engineer</title>
+  <meta name="description" content="Portfolio of Joel Peter Joseph — Ocean Data Scientist, M.Tech in Data Science, building maritime intelligence, geospatial AI, and deep learning systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Smooth Intro Curtain -->
+  <div id="intro-curtain" class="intro-curtain" aria-hidden="true">
+    <div class="sonar-loader">
+      <span class="sonar-ring"></span>
+      <span class="sonar-ring delay"></span>
+      <span class="sonar-core">JPJ</span>
+    </div>
+  </div>
+
+  <!-- Full-Viewport Interactive Ocean Canvas -->
+  <canvas id="ocean-canvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Caustic & Vignette Overlay -->
+  <div class="ocean-vignette" aria-hidden="true"></div>
+
+  <!-- Floating Glass Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-pill" aria-label="Primary Navigation">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-pulse"></span>
+        <span>JPJ</span>
+        <span class="brand-tag">OCEAN.AI</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <div class="nav-indicator" id="nav-indicator"></div>
+        <a href="#hero" class="nav-link active" data-section="hero">Surface</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#research" class="nav-link" data-section="research">Research</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </div>
+      <a href="Joel_Joseph_CV.pdf" target="_blank" rel="noopener" class="nav-cv-btn">
+        <span>CV</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      </a>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="#hero" class="mobile-link">Surface</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#research" class="mobile-link">Research &amp; Education</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="Joel_Joseph_CV.pdf" target="_blank" rel="noopener" class="mobile-link accent">Download CV (PDF)</a>
+    </div>
+  </header>
+
+  <!-- Right-Side Ocean Depth Telemetry Gauge -->
+  <aside class="depth-gauge" aria-label="Ocean Depth Indicator">
+    <div class="depth-readout">
+      <span class="depth-zone" id="depth-zone">EPIPELAGIC</span>
+      <span class="depth-meters" id="depth-meters">0000 m</span>
+    </div>
+    <div class="depth-track">
+      <div class="depth-fill" id="depth-fill"></div>
+      <a href="#hero" class="depth-dot active" data-target="hero" title="Surface · 0m"></a>
+      <a href="#experience" class="depth-dot" data-target="experience" title="Mesopelagic · 200m"></a>
+      <a href="#projects" class="depth-dot" data-target="projects" title="Twilight · 800m"></a>
+      <a href="#skills" class="depth-dot" data-target="skills" title="Bathypelagic · 1600m"></a>
+      <a href="#research" class="depth-dot" data-target="research" title="Abyssal · 2800m"></a>
+      <a href="#contact" class="depth-dot" data-target="contact" title="Trench · 4000m"></a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- SECTION 1: HERO (EPIPELAGIC ZONE - 0m) -->
+    <section id="hero" class="section hero-section" data-zone="EPIPELAGIC" data-depth="0">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge reveal">
+            <span class="pulse-dot"></span>
+            <span>Ocean Data Scientist &bull; AI / ML Engineer</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            <span class="title-line">Joel Peter</span>
+            <span class="title-line gradient-text">Joseph</span>
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            Designing intelligent maritime, geospatial, and deep learning systems—from
+            <strong>AIS vessel risk profiling</strong> and <strong>MODIS satellite oceanography</strong>
+            to <strong>Vision Transformers</strong> and <strong>reinforcement learning</strong>.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Systems</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <button type="button" class="btn btn-glass copy-email-btn" data-email="peterjoeljoseph@gmail.com">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>peterjoeljoseph@gmail.com</span>
+            </button>
+          </div>
+
+          <div class="hero-socials reveal">
+            <a href="https://www.linkedin.com/in/joel-peter-joseph-1a0374230" target="_blank" rel="noopener" class="social-chip" data-profile="linkedin" title="LinkedIn Profile">
+              <span>LinkedIn</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+            <a href="https://github.com/JoelPeterJoseph/" target="_blank" rel="noopener" class="social-chip" data-profile="github" title="GitHub Profile">
+              <span>GitHub</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+            <a href="https://orcid.org/0009-0000-5291-1197" target="_blank" rel="noopener" class="social-chip" data-profile="orcid" title="ORCID Profile">
+              <span>ORCID</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Ocean Sonar & Telemetry Card -->
+        <div class="hero-visual reveal">
+          <div class="glass-card sonar-card" data-tilt>
+            <div class="sonar-header">
+              <span class="mono-label">MARITIME TELEMETRY // LIVE</span>
+              <span class="sonar-status">ACTIVE</span>
+            </div>
+            <div class="sonar-display">
+              <div class="sonar-grid"></div>
+              <div class="sonar-sweep"></div>
+              <div class="sonar-circle c1"></div>
+              <div class="sonar-circle c2"></div>
+              <div class="sonar-circle c3"></div>
+              <span class="sonar-blip b1" title="NeelaNetra AIS"></span>
+              <span class="sonar-blip b2" title="MODIS PFZ"></span>
+              <span class="sonar-blip b3" title="River RL"></span>
+              <div class="sonar-center-dot"></div>
+            </div>
+            <div class="metrics-grid">
+              <div class="metric-item">
+                <span class="metric-val" data-count="9.16" data-decimals="2">9.16</span>
+                <span class="metric-lbl">M.Tech CGPA</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val" data-count="2" data-decimals="0">2</span>
+                <span class="metric-lbl">IEEE Xplore</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val" data-count="85" data-suffix="%" data-decimals="0">85%</span>
+                <span class="metric-lbl">NLP Accuracy</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val" data-count="40" data-suffix="%" data-decimals="0">40%</span>
+                <span class="metric-lbl">Prep Reduction</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#experience" class="scroll-cue" aria-label="Dive to Experience">
+        <span>Dive Deeper</span>
+        <div class="scroll-arrow"></div>
+      </a>
+    </section>
+
+    <!-- SECTION 2: WORK EXPERIENCE (MESOPELAGIC ZONE - 200m) -->
+    <section id="experience" class="section" data-zone="MESOPELAGIC" data-depth="200">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 // DEPTH 200M — MESOPELAGIC</span>
+          <h2 class="section-title">Work Experience</h2>
+          <p class="section-desc">Building production ML, maritime intelligence, and ethical data pipelines across research and industry.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-rail"></div>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-node"><span></span></div>
+            <div class="glass-card exp-card" data-tilt>
+              <div class="exp-top">
+                <div>
+                  <span class="exp-badge">Apr 2025 – Apr 2026 &bull; India</span>
+                  <h3>Ocean Data Scientist</h3>
+                  <p class="exp-org">Central Institute of Fisheries Technology (ICAR-CIFT)</p>
+                </div>
+                <span class="domain-tag marine">Maritime AI</span>
+              </div>
+              <ul class="exp-points">
+                <li>Developed <strong>NeelaNetra</strong> using AIS analytics, Vision Transformer, and XGBoost.</li>
+                <li>Built vessel tracking, risk profiling, and geospatial analytics pipelines.</li>
+              </ul>
+              <div class="tag-row">
+                <span>AIS Analytics</span><span>Vision Transformer</span><span>XGBoost</span><span>Geospatial</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-node"><span></span></div>
+            <div class="glass-card exp-card" data-tilt>
+              <div class="exp-top">
+                <div>
+                  <span class="exp-badge">Jul 2024 – Mar 2025 &bull; Remote</span>
+                  <h3>ML Engineer Intern</h3>
+                  <p class="exp-org">Open Ethics</p>
+                </div>
+                <span class="domain-tag ethics">Responsible AI</span>
+              </div>
+              <ul class="exp-points">
+                <li>Worked on the <strong>Open Ethics Data Passport</strong> project.</li>
+                <li>Developed supervised learning models using SME-verified datasets.</li>
+              </ul>
+              <div class="tag-row">
+                <span>Data Passport</span><span>Supervised Learning</span><span>SME Datasets</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-node"><span></span></div>
+            <div class="glass-card exp-card" data-tilt>
+              <div class="exp-top">
+                <div>
+                  <span class="exp-badge">Apr – May 2023 &bull; India</span>
+                  <h3>Data Science Intern</h3>
+                  <p class="exp-org">Keltron Knowledge Centre</p>
+                </div>
+                <span class="domain-tag nlp">NLP &amp; Data</span>
+              </div>
+              <ul class="exp-points">
+                <li>Built a sentiment analysis pipeline achieving <strong>85% accuracy</strong>.</li>
+                <li>Reduced data preprocessing effort by <strong>40%</strong>.</li>
+              </ul>
+              <div class="tag-row">
+                <span>Sentiment Analysis</span><span>NLP Pipeline</span><span>Data Preprocessing</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PROJECTS (TWILIGHT ZONE - 800m) -->
+    <section id="projects" class="section" data-zone="TWILIGHT" data-depth="800">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 // DEPTH 800M — TWILIGHT ZONE</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-desc">Interactive systems spanning satellite oceanography, maritime intelligence, reinforcement learning, and embedded vision.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects">
+          <div class="filter-pill" id="project-filter-pill"></div>
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Systems</button>
+          <button class="filter-btn" data-filter="marine" role="tab" aria-selected="false">Marine &amp; GeoAI</button>
+          <button class="filter-btn" data-filter="rl" role="tab" aria-selected="false">Forecasting &amp; RL</button>
+          <button class="filter-btn" data-filter="edge" role="tab" aria-selected="false">Edge &amp; IoT</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1: NeelaNetra -->
+          <article class="glass-card project-card reveal" data-category="marine" data-project="neelanetra" data-tilt>
+            <div class="project-visual marine-bg">
+              <div class="wave-svg-wrap">
+                <svg viewBox="0 0 200 60" class="mini-wave" preserveAspectRatio="none">
+                  <path d="M0,30 Q25,10 50,30 T100,30 T150,30 T200,30 L200,60 L0,60 Z" />
+                </svg>
+              </div>
+              <span class="project-type">Flagship &bull; ICAR-CIFT &amp; IEEE</span>
+            </div>
+            <div class="project-body">
+              <h3>NeelaNetra: Maritime Intelligence</h3>
+              <p>End-to-end maritime intelligence system combining AIS analytics, Vision Transformers, and XGBoost for vessel tracking and risk profiling.</p>
+              <div class="tag-row">
+                <span>Vision Transformer</span><span>XGBoost</span><span>AIS</span>
+              </div>
+              <button class="card-action" type="button">Inspect Architecture &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 2: AI-Powered Fish Tracking Web -->
+          <article class="glass-card project-card reveal" data-category="marine" data-project="fishtracking" data-tilt>
+            <div class="project-visual satellite-bg">
+              <div class="orbit-ring"></div>
+              <span class="project-type">Remote Sensing &bull; Web AI</span>
+            </div>
+            <div class="project-body">
+              <h3>AI-Powered Fish Tracking Web</h3>
+              <p>Developed a U-Net segmentation model using MODIS chlorophyll and Sea Surface Temperature (SST) data for Potential Fishing Zone (PFZ) prediction.</p>
+              <div class="tag-row">
+                <span>U-Net</span><span>MODIS</span><span>Chlorophyll &amp; SST</span>
+              </div>
+              <button class="card-action" type="button">Inspect Architecture &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 3: AI-Driven River Pollution Forecasting -->
+          <article class="glass-card project-card reveal" data-category="rl" data-project="river" data-tilt>
+            <div class="project-visual hydro-bg">
+              <div class="pulse-wave"></div>
+              <span class="project-type">Time-Series &bull; Deep RL</span>
+            </div>
+            <div class="project-body">
+              <h3>AI-Driven River Pollution Forecasting &amp; Restoration</h3>
+              <p>Combined LSTM-based temporal forecasting with Deep Q-Network (DQN) reinforcement learning for river pollution prediction and restoration.</p>
+              <div class="tag-row">
+                <span>LSTM</span><span>DQN</span><span>Reinforcement Learning</span>
+              </div>
+              <button class="card-action" type="button">Inspect Architecture &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 4: Simple Product Separation System -->
+          <article class="glass-card project-card reveal" data-category="edge" data-project="separation" data-tilt>
+            <div class="project-visual edge-bg">
+              <div class="grid-dots"></div>
+              <span class="project-type">Mechatronics &bull; Edge CV</span>
+            </div>
+            <div class="project-body">
+              <h3>Simple Product Separation System</h3>
+              <p>Automated real-time sorting system integrating Convolutional Neural Networks (CNN) with Raspberry Pi and Arduino actuation.</p>
+              <div class="tag-row">
+                <span>CNN</span><span>Raspberry Pi</span><span>Arduino</span>
+              </div>
+              <button class="card-action" type="button">Inspect Architecture &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: TECHNICAL SKILLS (BATHYPELAGIC ZONE - 1600m) -->
+    <section id="skills" class="section" data-zone="BATHYPELAGIC" data-depth="1600">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 // DEPTH 1600M — BATHYPELAGIC</span>
+          <h2 class="section-title">Technical Arsenal</h2>
+          <p class="section-desc">Core languages, frameworks, and deep learning architectures powering production pipelines.</p>
+        </div>
+
+        <div class="skills-tabs reveal" role="tablist" aria-label="Skill categories">
+          <button class="skill-tab active" data-skill-cat="all">All Capabilities</button>
+          <button class="skill-tab" data-skill-cat="languages">Languages</button>
+          <button class="skill-tab" data-skill-cat="tools">Libraries &amp; Tools</button>
+          <button class="skill-tab" data-skill-cat="ml">ML &amp; GenAI</button>
+        </div>
+
+        <div class="skills-matrix" id="skills-matrix">
+          <!-- Languages -->
+          <div class="glass-card skill-group reveal" data-group="languages">
+            <div class="skill-group-head">
+              <span class="skill-icon">{ }</span>
+              <h3>Languages</h3>
+              <span class="skill-count">05</span>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">C</span>
+              <span class="skill-chip">Java</span>
+              <span class="skill-chip">HTML</span>
+              <span class="skill-chip">SQL</span>
+            </div>
+          </div>
+
+          <!-- Libraries & Tools -->
+          <div class="glass-card skill-group reveal" data-group="tools">
+            <div class="skill-group-head">
+              <span class="skill-icon">&#9881;</span>
+              <h3>Libraries &amp; Tools</h3>
+              <span class="skill-count">11</span>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">PyTorch</span>
+              <span class="skill-chip">Scikit-learn</span>
+              <span class="skill-chip">Pandas</span>
+              <span class="skill-chip">OpenCV</span>
+              <span class="skill-chip">Git</span>
+              <span class="skill-chip">Docker</span>
+              <span class="skill-chip">Colab</span>
+              <span class="skill-chip">Flask</span>
+              <span class="skill-chip">Hugging Face</span>
+              <span class="skill-chip">NLP</span>
+              <span class="skill-chip">Power BI</span>
+            </div>
+          </div>
+
+          <!-- ML -->
+          <div class="glass-card skill-group reveal" data-group="ml">
+            <div class="skill-group-head">
+              <span class="skill-icon">&#10022;</span>
+              <h3>ML &amp; Architectures</h3>
+              <span class="skill-count">10</span>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">CNN</span>
+              <span class="skill-chip">RNN</span>
+              <span class="skill-chip">KNN</span>
+              <span class="skill-chip">YOLO</span>
+              <span class="skill-chip">Transformers (BERT)</span>
+              <span class="skill-chip">LSTM</span>
+              <span class="skill-chip">LLMs</span>
+              <span class="skill-chip">GenAI</span>
+              <span class="skill-chip">Chatbots</span>
+              <span class="skill-chip">U-Net</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: RESEARCH, EDUCATION & CREDENTIALS (ABYSSAL ZONE - 2800m) -->
+    <section id="research" class="section" data-zone="ABYSSAL" data-depth="2800">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 // DEPTH 2800M — ABYSSAL ZONE</span>
+          <h2 class="section-title">Publications, Education &amp; Honours</h2>
+          <p class="section-desc">Academic foundation, peer-reviewed IEEE Xplore research, and industry certifications.</p>
+        </div>
+
+        <div class="abyssal-grid">
+          <!-- Publications -->
+          <div class="glass-card abyssal-card reveal" data-tilt>
+            <div class="card-kicker">IEEE Xplore Publications</div>
+            <div class="pub-list">
+              <div class="pub-item">
+                <span class="pub-index">01</span>
+                <div>
+                  <h4>NeelaNetra: A Maritime Intelligence System</h4>
+                  <p class="pub-venue">IEEE Xplore</p>
+                </div>
+              </div>
+              <div class="pub-item">
+                <span class="pub-index">02</span>
+                <div>
+                  <h4>Data-Driven Approach for Medical Competency Assessment Using VR Patients</h4>
+                  <p class="pub-venue">IEEE Xplore</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education -->
+          <div class="glass-card abyssal-card reveal" data-tilt>
+            <div class="card-kicker">Education</div>
+            <div class="edu-list">
+              <div class="edu-item">
+                <div class="edu-top">
+                  <h4>Government Model Engineering College</h4>
+                  <span class="edu-year">2026</span>
+                </div>
+                <p class="edu-degree">M.Tech in Data Science &bull; <strong>CGPA: 9.16</strong></p>
+                <span class="edu-loc">Kerala, India</span>
+              </div>
+              <div class="edu-item">
+                <div class="edu-top">
+                  <h4>Sree Chitra Thirunal College of Engineering</h4>
+                  <span class="edu-year">2024</span>
+                </div>
+                <p class="edu-degree">B.Tech in CSE (AI&amp;ML), Minor in Mechatronics &bull; <strong>CGPA: 7.87</strong></p>
+                <span class="edu-loc">Kerala, India</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificates -->
+          <div class="glass-card abyssal-card reveal" data-tilt>
+            <div class="card-kicker">Certifications</div>
+            <div class="cert-list">
+              <div class="cert-pill"><strong>ML Engineer</strong> <span>micro1</span></div>
+              <div class="cert-pill"><strong>Cloud Computing</strong> <span>NPTEL</span></div>
+              <div class="cert-pill"><strong>Data Science</strong> <span>British Airways</span></div>
+              <div class="cert-pill"><strong>Industry 4.0 &amp; IoT</strong> <span>NPTEL</span></div>
+              <div class="cert-pill"><strong>Climate Risk Analysis</strong> <span>UNESCO</span></div>
+            </div>
+          </div>
+
+          <!-- Honours -->
+          <div class="glass-card abyssal-card honour-card reveal" data-tilt>
+            <div class="card-kicker">Honours &amp; Recognition</div>
+            <div class="honour-box">
+              <div class="trophy-badge">&#9733;</div>
+              <div>
+                <h4>Runner-up, SELL ME THE PRODUCT</h4>
+                <p>IEEE SCT</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CONTACT BEACON (HADAL TRENCH - 4000m) -->
+    <section id="contact" class="section contact-section" data-zone="HADAL TRENCH" data-depth="4000">
+      <div class="container">
+        <div class="glass-card contact-beacon reveal">
+          <span class="section-kicker">05 // DEPTH 4000M — SURFACE BEACON</span>
+          <h2 class="contact-title">Let's Build Intelligent Systems</h2>
+          <p class="contact-desc">
+            Open to collaborations in Ocean Data Science, Geospatial AI, Computer Vision, and Machine Learning Engineering.
+          </p>
+          <div class="contact-actions">
+            <a href="mailto:peterjoeljoseph@gmail.com" class="btn btn-primary">
+              <span>Send Email</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+            <button type="button" class="btn btn-glass copy-email-btn" data-email="peterjoeljoseph@gmail.com">
+              <span>Copy peterjoeljoseph@gmail.com</span>
+            </button>
+            <a href="Joel_Joseph_CV.pdf" target="_blank" rel="noopener" class="btn btn-glass">
+              <span>View CV PDF</span>
+            </a>
+          </div>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/joel-peter-joseph-1a0374230" target="_blank" rel="noopener" class="profile-link" data-profile="linkedin">LinkedIn</a>
+            <span>&bull;</span>
+            <a href="https://github.com/JoelPeterJoseph/" target="_blank" rel="noopener" class="profile-link" data-profile="github">GitHub</a>
+            <span>&bull;</span>
+            <a href="https://orcid.org/0009-0000-5291-1197" target="_blank" rel="noopener" class="profile-link" data-profile="orcid">ORCID</a>
+          </div>
+        </div>
+        <footer class="site-footer">
+          <span>&copy; 2026 Joel Peter Joseph</span>
+          <span class="mono-label">CRAFTED IN THE DEEP</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="glass-card modal-panel">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      <span class="section-kicker" id="modal-kicker">SYSTEM ARCHITECTURE</span>
+      <h3 id="modal-title">Project Title</h3>
+      <p id="modal-summary" class="modal-summary"></p>
+      <div class="modal-highlights" id="modal-highlights"></div>
+      <div class="tag-row" id="modal-tags"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
